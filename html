@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THREE NAMES, TWO VOICES, ONE MAN • Min Yoongi, SUGA, Agust D</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Cpath d='M30 25 L70 25 L50 45 Z M50 45 L30 75 L70 75 Z' fill='%23c8a261' stroke='%23b22222' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Noto+Serif+KR:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap');
+:root{--bg:#0a0a0a;--card:#141414;--gold:#c8a261;--crim:#b22222;--crim-d:#7a1c1d;--mint:#82c0cc;--txt:#e2e8f0;--mut:#94a3b8;--dim:#64748b;--bd:#222;--bd-a:#3a3222}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-margin-top:76px}
+body{background:var(--bg);color:var(--txt);font-family:'Space Grotesk',sans-serif;line-height:1.65;overflow-x:hidden}
+.nav{position:sticky;top:0;z-index:99;background:rgba(10,10,10,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd);padding:.7rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.brand{display:flex;align-items:center;gap:.5rem;color:var(--gold);text-decoration:none;font-family:'Cinzel',serif;font-weight:800;font-size:.95rem;letter-spacing:1px}
+.nav-links{display:flex;gap:.5rem;flex-wrap:wrap}
+.nav-links a{color:var(--mut);text-decoration:none;font-size:.82rem;padding:.35rem .65rem;border-radius:4px;transition:.2s}
+.nav-links a:hover{color:var(--gold);background:rgba(200,162,97,.1)}
+header{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4rem 1.5rem;background:radial-gradient(circle at center,#1a1510 0%,#0a0a0a 78%);border-bottom:1px solid var(--bd-a)}
+.pre{font-family:'Cinzel',serif;color:var(--crim);letter-spacing:5px;font-size:.95rem;font-weight:800;margin-bottom:1rem;text-transform:uppercase}
+h1{font-family:'Cinzel',serif;font-size:clamp(2.2rem,6vw,3.9rem);color:var(--gold);line-height:1.1;max-width:980px;margin-bottom:1rem}
+.sub{font-family:'Noto Serif KR',serif;color:var(--mut);font-size:1.2rem;max-width:700px;margin-bottom:2rem}
+.badges{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.2rem}
+.badge{background:#141414;border:1px solid var(--bd-a);padding:.45rem 1rem;border-radius:20px;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+.badge b{color:var(--gold)}
+.cta{background:linear-gradient(135deg,var(--crim),var(--crim-d));color:#fff;padding:.9rem 2rem;border-radius:4px;text-decoration:none;font-weight:700;letter-spacing:1px;border:1px solid rgba(200,162,97,.4);transition:.25s}
+.cta:hover{transform:translateY(-2px);border-color:var(--gold)}
+section{padding:5rem 1.5rem;max-width:1160px;margin:0 auto;scroll-margin-top:76px}
+.sec-h{text-align:center;margin-bottom:3rem}
+.sec-tag{font-family:'Cinzel',serif;color:var(--crim);letter-spacing:4px;font-size:.8rem;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.sec-t{font-family:'Cinzel',serif;color:var(--gold);font-size:clamp(1.6rem,3.5vw,2.2rem)}
+.div{width:56px;height:2px;background:var(--gold);margin:1rem auto}
+.sec-intro{max-width:680px;margin:0 auto;color:var(--mut)}
+.grid-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+.g-card{background:var(--card);border:1px solid var(--bd);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.g-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.g-img{position:relative;padding-top:125%;background:#111;overflow:hidden}
+.g-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.g-tag{position:absolute;top:.75rem;left:.75rem;background:rgba(10,10,10,.85);border:1px solid var(--gold);color:var(--gold);font-size:.68rem;padding:.25rem .6rem;border-radius:4px;text-transform:uppercase;font-weight:700}
+.g-info{padding:1.1rem;flex:1;display:flex;flex-direction:column}
+.g-info h3{font-family:'Cinzel',serif;font-size:1rem;color:#fff;margin-bottom:.35rem}
+.g-info p{font-size:.84rem;color:var(--mut);margin-bottom:.7rem}
+.g-cred{font-size:.7rem;color:var(--dim);font-style:italic;border-top:1px solid #1d1d1d;padding-top:.5rem;margin-top:auto}
+.tl-wrap{background:#0e0e0e;border:1px solid var(--bd-a);border-radius:8px;padding:1.5rem;overflow-x:auto}
+.tl-grid{display:flex;gap:1rem;min-width:860px}
+.tl-n{flex:1;background:var(--card);border-left:3px solid var(--gold);padding:1rem;border-radius:0 6px 6px 0}
+.tl-y{font-family:'Cinzel',serif;color:var(--gold);font-size:1.15rem;font-weight:800}
+.tl-e{font-size:.72rem;color:var(--crim);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin:.2rem 0 .45rem}
+.tl-n p{font-size:.8rem;color:var(--mut)}
+.essay{max-width:800px;margin:0 auto 3.5rem}
+.essay-lead{font-family:'Noto Serif KR',serif;font-size:1.18rem;border-left:3px solid var(--crim);padding-left:1.25rem;margin-bottom:1.5rem;color:#f1f5f9}
+.essay p{margin-bottom:1.3rem;color:var(--txt)}
+.pq{background:linear-gradient(135deg,#16120e,#0d0d0d);border:1px solid var(--bd-a);border-left:4px solid var(--gold);padding:1.5rem 1.75rem;margin:2rem 0;border-radius:0 8px 8px 0}
+.pq q{font-family:'Noto Serif KR',serif;font-size:1.15rem;color:#fff;font-style:italic;display:block;margin-bottom:.75rem}
+.pq span{font-size:.8rem;color:var(--gold);font-weight:700;letter-spacing:1px}
+.duality{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.5rem}
+.l-card{background:var(--card);border:1px solid var(--bd);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.l-card.bts{border-top:3px solid var(--mint)}
+.l-card.ad{border-top:3px solid var(--crim)}
+.l-top{padding:.9rem 1.25rem;background:#111;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1d1d1d;gap:.5rem}
+.l-src{font-family:'Cinzel',serif;font-size:.85rem;color:var(--gold);font-weight:700}
+.l-p{font-size:.66rem;text-transform:uppercase;padding:.2rem .5rem;border-radius:4px;font-weight:700;white-space:nowrap}
+.bts .l-p{background:rgba(130,192,204,.15);color:var(--mint)}
+.ad .l-p{background:rgba(178,34,34,.18);color:#f87171}
+.l-body{padding:1.4rem;flex:1}
+.l-kr{font-family:'Noto Serif KR',serif;font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:.75rem}
+.l-en{font-size:.9rem;color:var(--mut);font-style:italic;border-left:2px solid #2d3748;padding-left:.7rem}
+.l-btn{width:100%;background:#181818;border:none;color:var(--gold);padding:.7rem 1.25rem;font:600 .78rem 'Space Grotesk',sans-serif;cursor:pointer;display:flex;justify-content:space-between}
+.l-btn:hover{background:#222}
+.l-ans{display:none;padding:1rem 1.25rem;background:#0e0e0e;font-size:.84rem;color:var(--mut);border-top:1px solid #1c1c1c}
+.p-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.25rem}
+.p-card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:1.5rem}
+.p-card small{color:var(--crim);text-transform:uppercase;font-weight:700;letter-spacing:1.2px;font-size:.68rem}
+.p-card h3{font-family:'Cinzel',serif;color:#fff;font-size:1.25rem;margin:.25rem 0}
+.p-card .art{color:var(--gold);font-size:.85rem;margin-bottom:.75rem}
+.p-card p{font-size:.85rem;color:var(--mut)}
+.q-box{background:#0f0f0f;border:1px solid var(--bd-a);border-radius:8px;max-width:680px;margin:0 auto;padding:2rem}
+.q-start,.q-res{text-align:center;padding:1.5rem .5rem}
+.q-start h3,.q-res h3{font-family:'Cinzel',serif;color:#fff;font-size:1.45rem;margin:.75rem 0}
+.q-btn{background:linear-gradient(135deg,var(--crim),var(--crim-d));color:#fff;border:1px solid rgba(200,162,97,.45);padding:.8rem 1.8rem;font:700 .9rem 'Space Grotesk',sans-serif;border-radius:4px;cursor:pointer;transition:.2s;margin-top:1rem}
+.q-btn:hover{background:linear-gradient(135deg,#c92a2a,#8c1d1e);border-color:var(--gold)}
+.q-btn:active{transform:scale(.97);background:var(--gold);color:#000}
+.q-game,.q-res{display:none}
+.q-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1d1d1d;padding-bottom:.65rem;margin-bottom:1rem;font-weight:700}
+.q-prog{color:var(--gold)}
+.q-time{color:var(--mint)}
+.t-bar{height:4px;background:#1a1a1a;border-radius:2px;overflow:hidden;margin-bottom:1.2rem}
+.t-fill{height:100%;width:100%;background:linear-gradient(90deg,var(--mint),var(--crim));transition:width .1s linear}
+.q-art{background:#141414;border:1px solid #222;border-radius:6px;overflow:hidden;margin-bottom:1.1rem}
+.q-art svg{width:100%;height:140px;display:block}
+.q-cred{font-size:.66rem;color:var(--dim);padding:.3rem .7rem;background:#0b0b0b;border-top:1px solid #1c1c1c}
+.q-text{font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:1.1rem;transition:opacity .35s}
+.opts{display:flex;flex-direction:column;gap:.6rem}
+.opt{background:#141414;border:1px solid #272727;color:var(--txt);padding:.85rem 1rem;border-radius:6px;font:500 .9rem 'Space Grotesk',sans-serif;text-align:left;cursor:pointer;display:flex;align-items:center;gap:.75rem;transition:.2s}
+.opt:hover:not(:disabled){border-color:var(--gold);background:#1c1c1c}
+.opt-k{width:26px;height:26px;border-radius:4px;background:#222;color:var(--mut);display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.75rem;flex-shrink:0}
+.opt.right{border-color:#2e7d32;background:rgba(46,125,50,.15)}
+.opt.right .opt-k{background:#2e7d32;color:#fff}
+.opt.wrong{border-color:#c62828;background:rgba(198,40,40,.15)}
+.opt.wrong .opt-k{background:#c62828;color:#fff}
+.ltr{transition:color .12s ease}
+.ltr.lit{color:var(--gold);font-weight:700}
+.score-c{width:104px;height:104px;border-radius:50%;border:3px solid var(--gold);display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0 auto 1rem;background:rgba(200,162,97,.08)}
+.score-c b{font-size:1.9rem;color:var(--gold)}
+.sources{background:#090909;border:1px solid var(--bd);border-radius:6px;padding:1.4rem;margin-top:3rem}
+.sources h4{font-family:'Cinzel',serif;color:var(--gold);font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:.6rem}
+.sources ul{padding-left:1.2rem;font-size:.8rem;color:var(--dim)}
+footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-align:center;font-size:.78rem;color:var(--dim)}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="#" class="brand">
+    <svg width="22" height="22" viewBox="0 0 100 100"><path d="M30 25 L70 25 L50 45 Z M50 45 L30 75 L70 75 Z" fill="#c8a261" stroke="#b22222" stroke-width="3"/></svg>
+    YOONGI • SUGA • AGUST D
+  </a>
+  <div class="nav-links">
+    <a href="#gallery">Gallery</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#lyrics">Duality</a>
+    <a href="#producer">Producer</a>
+    <a href="#stillness">Stillness</a>
+    <a href="#quiz">Quiz</a>
+  </div>
+</nav>
+
+<header>
+  <div class="pre">Three Names • Two Voices • One Man</div>
+  <h1>THE ARCHITECTURE OF NOISE AND QUIET</h1>
+  <p class="sub">Inside the dual, unvarnished world of Min Yoongi, SUGA of BTS, and Agust D</p>
+  <div class="badges">
+    <div class="badge"><b>SUGA</b> BTS Anchor</div>
+    <div class="badge"><b>Agust D</b> The Unfiltered Persona</div>
+    <div class="badge"><b>Min Yoongi</b> Producer & Composer</div>
+  </div>
+  <a href="#gallery" class="cta">Explore the Journey ↓</a>
+</header>
+
+<section id="gallery">
+  <div class="sec-h">
+    <span class="sec-tag">Visual Identity</span>
+    <h2 class="sec-t">THE MANY FACETS OF MIN YOONGI</h2>
+    <div class="div"></div>
+    <p class="sec-intro">From fiery arena stages and studio focus to playful backstage candids and quiet moments at home.</p>
+  </div>
+  <div class="grid-g">
+    <article class="g-card">
+      <div class="g-img"><span class="g-tag">Stage Fire</span><img src="available_items_4562a5_7.jpg" alt="Agust D performing live during the D-DAY tour"></div>
+      <div class="g-info"><h3>The Performer: Agust D Live</h3><p>Raw intensity, sweat, and razor-sharp delivery during the solo D-DAY world tour.</p><div class="g-cred">Live Concert Photography • 2023 Tour</div></div>
+    </article>
+    <article class="g-card">
+      <div class="g-img"><span class="g-tag">Serious Producer</span><img src="b351b8-4-final.jpg" alt="Min Yoongi working in his studio"></div>
+      <div class="g-info"><h3>The Architect: Studio Genius</h3><p>Deep in composition, mixing tracks and sculpting beats behind the soundboard.</p><div class="g-cred">Studio Candid • Producer Min Yoongi</div></div>
+    </article>
+    <article class="g-card">
+      <div class="g-img"><span class="g-tag">Playful & Silly</span><img src="report_66acbe_final.jpg" alt="Min Yoongi smiling backstage with iced Americano"></div>
+      <div class="g-info"><h3>The Human: Backstage Play</h3><p>Iced Americano in hand, flashing a peace sign in an unposed candid moment.</p><div class="g-cred">Backstage Candid • Silly Persona</div></div>
+    </article>
+    <article class="g-card">
+      <div class="g-img"><span class="g-tag">Soft Stillness</span><img src="temp_1d3262_0.jpg" alt="Min Yoongi holding his toy poodle Min Holly"></div>
+      <div class="g-info"><h3>The Sanctuary: Yoongi & Holly</h3><p>Warm, unvarnished stillness holding his toy poodle Min Holly far from stadium noise.</p><div class="g-cred">Domestic Candid • Min Yoongi & Min Holly</div></div>
+    </article>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="sec-h">
+    <span class="sec-tag">The Arc: 2013 → 2023</span>
+    <h2 class="sec-t">A DECADE OF EVOLUTION</h2>
+    <div class="div"></div>
+  </div>
+  <div class="tl-wrap">
+    <div class="tl-grid">
+      <div class="tl-n"><div class="tl-y">2013</div><div class="tl-e">Debut</div><p>Debuts in BTS as SUGA while quietly enduring his pre-debut delivery accident shoulder injury.</p></div>
+      <div class="tl-n"><div class="tl-y">2016</div><div class="tl-e">Agust D</div><p>Releases self-titled solo mixtape confronting depression, compulsion, and fame head-on.</p></div>
+      <div class="tl-n"><div class="tl-y">2018</div><div class="tl-e">Love Yourself</div><p>Explores collective healing with BTS and encourages fans that it is okay not to have a dream.</p></div>
+      <div class="tl-n"><div class="tl-y">2020</div><div class="tl-e">D-2 & Surgery</div><p>Drops <em>D-2</em> and finally undergoes left shoulder surgery after eight years of pain.</p></div>
+      <div class="tl-n"><div class="tl-y">2023</div><div class="tl-e">D-DAY</div><p>Closes the trilogy on tour and reflects that his lingering negative feelings had finally lifted.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="lyrics">
+  <div class="sec-h">
+    <span class="sec-tag">Duality in Ink</span>
+    <h2 class="sec-t">SUGA IN BTS VS. AGUST D</h2>
+    <div class="div"></div>
+  </div>
+  <div class="essay">
+    <p class="essay-lead">Most artists build one digestible brand. Min Yoongi built two separate stages so neither voice would ever have to lie.</p>
+    <p>Inside BTS, Yoongi writes like an older brother holding the line—turning his own exhaustion into solidarity so listeners feel less alone. As <strong>Agust D</strong>, the guardrail comes down completely, exposing panic attacks, family trauma, and the torn labrum from his 2012 delivery accident that he carried for eight years before undergoing surgery in 2020.</p>
+    <div class="pq">
+      <q>After my final Agust D performance, I felt like the lingering negative feelings and anger had finally dissolved.</q>
+      <span>— MIN YOONGI, POST-TOUR REFLECTION (2023)</span>
+    </div>
+    <p>Even during BTS's <em>Love Yourself</em> era, he stayed candid about finding self-love difficult in practice. Rather than pretending perfection, his arc moves from survival in 2016 to release by 2023—letting anger go without erasing the history that shaped him.</p>
+  </div>
+  <div class="duality">
+    <div class="l-card bts">
+      <div class="l-top"><span class="l-src">"Tomorrow" (2014)</span><span class="l-p">SUGA • BTS</span></div>
+      <div class="l-body">
+        <div class="l-kr">“매일매일이 Ctrl C, Ctrl V 반복되네 / 갈 길은 먼데 왜 난 제자리니”</div>
+        <div class="l-en">“Every day repeats itself like Ctrl C, Ctrl V / There’s a long way to go, so why am I standing in the same place?”</div>
+      </div>
+      <button class="l-btn" onclick="tog('a1')"><span>Analysis: Collective Lifeline</span><span>▼</span></button>
+      <div id="a1" class="l-ans">SUGA frames exhaustion as a shared generational struggle, turning dread into encouragement to keep moving.</div>
+    </div>
+    <div class="l-card ad">
+      <div class="l-top"><span class="l-src">"마지막 (The Last)" (2016)</span><span class="l-p">Agust D • Solo</span></div>
+      <div class="l-body">
+        <div class="l-kr">“우울증 강박 때때로 다시금 / Hell, no, 어쩌면 그게 내 본모습일지도”</div>
+        <div class="l-en">“Depression, compulsion, at times relapse / Hell no, maybe that’s just my true self”</div>
+      </div>
+      <button class="l-btn" onclick="tog('a2')"><span>Analysis: Unfiltered Mirror</span><span>▼</span></button>
+      <div id="a2" class="l-ans">Agust D removes the idol filter to speak plainly about clinical vulnerability and self-confrontation.</div>
+    </div>
+    <div class="l-card bts">
+      <div class="l-top"><span class="l-src">"Interlude: Shadow" (2020)</span><span class="l-p">SUGA • BTS</span></div>
+      <div class="l-body">
+        <div class="l-kr">“가장 밑바닥의 나를 마주하는 순간 / 공교롭게도 여긴 가장 높은 곳이야”</div>
+        <div class="l-en">“The moment I face the lowest version of myself / Coincidentally, this is the highest place”</div>
+      </div>
+      <button class="l-btn" onclick="tog('a3')"><span>Analysis: The Price of Height</span><span>▼</span></button>
+      <div id="a3" class="l-ans">He connects ambition and fear inside a BTS album, showing how the shadow grows alongside the spotlight.</div>
+    </div>
+    <div class="l-card ad">
+      <div class="l-top"><span class="l-src">"AMYGDALA" (2023)</span><span class="l-p">Agust D • Solo</span></div>
+      <div class="l-body">
+        <div class="l-kr">“끊임없던 시련은 날 죽이지 못했고 / 다시금 나는 연꽃을 피워내”</div>
+        <div class="l-en">“The never-ending trials failed to kill me / And once again, I bloom a lotus flower”</div>
+      </div>
+      <button class="l-btn" onclick="tog('a4')"><span>Analysis: From Mud to Bloom</span><span>▼</span></button>
+      <div id="a4" class="l-ans">Facing his mother’s surgery, his father’s illness, and his accident, he claims growth instead of erasure.</div>
+    </div>
+  </div>
+</section>
+
+<section id="producer">
+  <div class="sec-h">
+    <span class="sec-tag">Behind the Curtain</span>
+    <h2 class="sec-t">THE PRODUCER FOR OTHER ARTISTS</h2>
+    <div class="div"></div>
+  </div>
+  <div class="p-grid">
+    <div class="p-card"><small>2017 • R&B / Pop</small><h3>"Wine" (오늘 취하면)</h3><div class="art">Suran ft. Changmo</div><p>Co-produced and arranged by SUGA—earned him the Best Soul/R&B Award at the Melon Music Awards and proved his ear beyond hip-hop.</p></div>
+    <div class="p-card"><small>2020 • Indie Pop</small><h3>"eight" (에잇)</h3><div class="art">IU (Prod. & Feat. SUGA)</div><p>A breezy, nostalgic collaboration uniting two 1993-born songwriters reflecting on youth and memory.</p></div>
+    <div class="p-card"><small>2022 • Dance / Hip-Hop</small><h3>"That That"</h3><div class="art">PSY (Prod. & Feat. SUGA)</div><p>High-energy, theatrical swagger that showcased his comedic timing and sharp hook-writing chops.</p></div>
+  </div>
+</section>
+
+<section id="stillness">
+  <div class="sec-h">
+    <span class="sec-tag">Stage Fire & Quiet Home</span>
+    <h2 class="sec-t">MIN HOLLY, CATS & THE TWO STAGES</h2>
+    <div class="div"></div>
+  </div>
+  <div class="essay">
+    <p>On a BTS stage, SUGA locks into seven-member precision—often stepping back to anchor the beat and hype the room with a dry smirk. On an <strong>Agust D</strong> stage, the choreography dissolves into raw arena confrontation: one mic, live band, sheer stamina, and total command of the floor.</p>
+    <p>And offstage, the armor drops instantly around animals. Fans famously associate him with cat energy and his own soft spot for cats—and whenever his brown toy poodle <strong>Min Holly</strong> comes up, the fiercest rapper in the room melts into a proud, quiet dog dad.</p>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="sec-h">
+    <span class="sec-tag">50-Question Rotating Bank</span>
+    <h2 class="sec-t">HOW WELL DO YOU KNOW YOONGI, SUGA & AGUST D?</h2>
+    <div class="div"></div>
+  </div>
+  <div class="q-box">
+    <div id="qs" class="q-start">
+      <div style="font-size:2.5rem;color:var(--gold)">◆</div>
+      <h3>10 Random Questions • 15 Seconds Each</h3>
+      <p style="color:var(--mut);font-size:.9rem">Pulled fresh from a 50-question bank every time you play.</p>
+      <button class="q-btn" onclick="startQ()">Start the Challenge</button>
+    </div>
+    <div id="qg" class="q-game">
+      <div class="q-top"><span id="qprog" class="q-prog">1/10</span><span id="qtime" class="q-time">15s</span></div>
+      <div class="t-bar"><div id="tfill" class="t-fill"></div></div>
+      <div class="q-art"><div id="qsvg"></div><div id="qcred" class="q-cred"></div></div>
+      <div id="qtxt" class="q-text"></div>
+      <div id="qopts" class="opts"></div>
+    </div>
+    <div id="qr" class="q-res">
+      <div class="score-c"><b id="qscore">0</b><span style="font-size:.75rem;color:var(--dim)">/ 10</span></div>
+      <h3 id="qmsg">Nice run!</h3>
+      <button class="q-btn" onclick="startQ()">Play Again (New 10)</button>
+    </div>
+  </div>
+  <div class="sources">
+    <h4>Verified Sources & Credits</h4>
+    <ul>
+      <li><em>SUGA: Road to D-DAY</em> (Disney+ / Weverse Documentary, 2023) — creative process and tour reflections.</li>
+      <li><em>Suchwita</em> (BANGTANTV, 2022–2024) — candid artist interviews and production history.</li>
+      <li>Official BigHit Music / Hybe lyric notes and Melon Music Awards producer credits.</li>
+    </ul>
+  </div>
+</section>
+
+<footer><p>Editorial Tribute • Min Yoongi / SUGA / Agust D — Built in Obsidian, Gold, Crimson & Mint.</p></footer>
+
+<script>
+const tog=id=>{const el=document.getElementById(id);el.style.display=el.style.display==='block'?'none':'block'};
+const svgPlate=(label,accent)=>`<svg viewBox="0 0 600 140" xmlns="http://www.w3.org/2000/svg"><rect width="600" height="140" fill="#121212"/><rect x="14" y="14" width="572" height="112" fill="none" stroke="${accent}" stroke-opacity="0.45" stroke-width="1.5"/><text x="300" y="76" fill="${accent}" font-family="Cinzel,serif" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="4">${label}</text></svg>`;
+const BANK=[
+["When was Min Yoongi born?",["March 9, 1993","December 30, 1995","February 18, 1994","September 12, 1994"],0,"BIRTHDAY PLATE","#c8a261"],
+["Where was Yoongi born?",["Daegu, South Korea","Busan, South Korea","Gwangju, South Korea","Ilsan, South Korea"],0,"DAEGU TOWN","#b22222"],
+["What does the 'DT' in Agust D stand for?",["Daegu Town","Dark Tone","Double Track","Deep Tempo"],0,"AGUST D","#c8a261"],
+["What is the name of Yoongi's toy poodle?",["Min Holly","Yeontan","Bam","Monie"],0,"MIN HOLLY","#82c0cc"],
+["Which 2016 mixtape introduced Agust D?",["Agust D","D-2","D-DAY","Hope World"],0,"2016 MIXTAPE","#b22222"],
+["Which 2023 album completed the Agust D trilogy?",["D-DAY","D-2","Face","Indigo"],0,"D-DAY 2023","#c8a261"],
+["What caused Yoongi's left shoulder injury in 2012?",["A delivery accident","A basketball fall","A stage jump","A gym injury"],0,"THE SHOULDER","#b22222"],
+["In what year did Yoongi have shoulder surgery?",["2020","2018","2016","2022"],0,"RECOVERY 2020","#82c0cc"],
+["Which song names the brain's fear center?",["AMYGDALA","Daechwita","Shadow","Seesaw"],0,"AMYGDALA","#b22222"],
+["Which track opens with 'Ctrl C, Ctrl V'?",["Tomorrow","NO","Danger","Dope"],0,"TOMORROW","#82c0cc"],
+["What famous 2018 quote is he known for?",["It's okay not to have a dream","Dream bigger every day","Never rest twice","Be number one always"],0,"2018 QUOTE","#c8a261"],
+["Which year did Yoongi famously wear a maid outfit?",["2015","2019","2021","2023"],0,"VARIETY ERA","#c8a261"],
+["Which snack does he love grabbing casually?",["Tangerines","Pickles","Marshmallows","Pretzels"],0,"FAV SNACK","#c8a261"],
+["Which artist sang 'Wine' produced by SUGA?",["Suran","Heize","Taeyeon","Lee Hi"],0,"PRODUCER","#82c0cc"],
+["Which IU track did SUGA produce and feature on?",["eight","Palette","Lilac","Blueming"],0,"IU • EIGHT","#82c0cc"],
+["Which PSY hit did SUGA produce and feature on?",["That That","Gangnam Style","Gentleman","New Face"],0,"THAT THAT","#c8a261"],
+["What is the name of Yoongi's talk show?",["Suchwita","Run BTS","In the SOOP","Bon Voyage"],0,"SUCHWITA","#c8a261"],
+["What instrument did Yoongi start learning early?",["Piano","Cello","Drums","Saxophone"],0,"GENIUS LAB","#c8a261"],
+["What is the name of his studio?",["Genius Lab","Hope World","RKive","Golden Room"],0,"GENIUS LAB","#82c0cc"],
+["Which animal is Yoongi most compared to?",["Cat","Wolf","Bear","Fox"],0,"CAT ENERGY","#82c0cc"],
+["Which track features 'Min Yoongi is already dead'?",["The Last","So Far Away","People","Haegeum"],0,"THE LAST","#b22222"],
+["Which BTS album features 'Interlude: Shadow'?",["Map of the Soul: 7","Wings","BE","Proof"],0,"SHADOW","#82c0cc"],
+["Which instrument gives 'Haegeum' its title?",["A traditional Korean string instrument","A brass horn","A flute","A wooden drum"],0,"HAEGEUM","#b22222"],
+["Which year did 'D-2' drop?",["2020","2019","2021","2018"],0,"D-2 ERA","#c8a261"],
+["What is the title track of 'D-2'?",["Daechwita","People","Burn It","Honsool"],0,"DAECHWITA","#b22222"],
+["What is the title track of 'D-DAY'?",["Haegeum","AMYGDALA","Snooze","Life Goes On"],0,"D-DAY","#b22222"],
+["What drink is Yoongi often seen holding backstage?",["Iced Americano","Matcha Latte","Apple Juice","Cola"],0,"AMERICANO","#c8a261"],
+["What does 'SUGA' spell backward?",["AGUS","GUSA","UGAS","ASGU"],0,"WORDPLAY","#c8a261"],
+["Which 2023 documentary followed his album making?",["Road to D-DAY","Break the Silence","Burn the Stage","Bring the Soul"],0,"DOCUMENTARY","#82c0cc"],
+["Which song did he write for 'Love Yourself: Answer'?",["Trivia: Seesaw","Epiphany","Euphoria","Serendipity"],0,"SEESAW","#82c0cc"],
+["Which underground crew did Yoongi rap with pre-debut?",["D-Town","Epik High","Illionaire","AOMG"],0,"D-TOWN","#b22222"],
+["What color is most tied to his BTS fandom?",["Purple","Silver","Lime","Coral"],0,"ARMY","#c8a261"],
+["Which track closes the 'D-DAY' album?",["Life Goes On","Polar Night","HUH?!","SDL"],0,"CLOSER","#82c0cc"],
+["Which track features Ryuichi Sakamoto and Woosung?",["Snooze","People Pt.2","Haegeum","Burn It"],0,"SNOOZE","#c8a261"],
+["Which artist featured on 'People Pt.2'?",["IU","Suran","Halsey","MAX"],0,"PEOPLE PT.2","#82c0cc"],
+["In 'AMYGDALA', what flower does he say blooms?",["Lotus","Rose","Lily","Orchid"],0,"LOTUS","#b22222"],
+["What sport did Yoongi play a lot in school?",["Basketball","Baseball","Tennis","Soccer"],0,"SHOOTING GUARD","#c8a261"],
+["What basketball position inspired 'SUGA'?",["Shooting Guard","Center","Small Forward","Coach"],0,"SUGA","#c8a261"],
+["What is his BTS debut date?",["June 13, 2013","July 9, 2013","March 9, 2013","June 1, 2013"],0,"DEBUT 2013","#c8a261"],
+["Which 2016 track features Suran on 'Agust D'?",["So Far Away","Tony Montana","Give It to Me","724148"],0,"SO FAR AWAY","#82c0cc"],
+["Which 'Agust D' track refers to his studio address?",["724148","140503","The Last","Interlude"],0,"724148","#b22222"],
+["Which 'Agust D' track refers to a past date?",["140503 at dawn","28","Strange","Honsool"],0,"140503","#b22222"],
+["Which BTS song features his iconic 'A to the G to the U to the STD'?",["Cypher Pt. 3","Not Today","Mic Drop","Fire"],0,"CYPHER","#b22222"],
+["What is his zodiac sign?",["Pisces","Aries","Leo","Taurus"],0,"PISCES","#82c0cc"],
+["Which dog breed is Min Holly?",["Toy Poodle","Pomeranian","Doberman","Shiba"],0,"MIN HOLLY","#82c0cc"],
+["Which year did he win Best Producer at Melon Music Awards?",["2017","2015","2021","2023"],0,"MMA 2017","#c8a261"],
+["Which track means 'drinking alone'?",["Honsool","Set Me Free","SDL","Burn It"],0,"HONSOOL","#b22222"],
+["Who joined him on 'Burn It'?",["MAX","PSY","IU","j-hope"],0,"BURN IT","#c8a261"],
+["Which 'D-2' song features RM?",["Strange","28","People","Moonlight"],0,"STRANGE","#82c0cc"],
+["What city hosted the final D-DAY tour stops?",["Seoul","Tokyo","Chicago","Bangkok"],0,"FINAL SHOW","#b22222"]
+];
+let pool=[],idx=0,score=0,timer=null,left=15,locked=false;
+const shuf=a=>[...a].sort(()=>Math.random()-.5);
+function startQ(){
+  pool=shuf(BANK).slice(0,10);idx=0;score=0;
+  document.getElementById('qs').style.display='none';
+  document.getElementById('qr').style.display='none';
+  document.getElementById('qg').style.display='block';
+  showQ();
+}
+function showQ(){
+  clearInterval(timer);locked=false;left=15;
+  const [q,opts,ans,label,col]=pool[idx];
+  document.getElementById('qprog').textContent=`${idx+1}/10`;
+  document.getElementById('qtime').textContent='15s';
+  document.getElementById('tfill').style.width='100%';
+  document.getElementById('qsvg').innerHTML=svgPlate(label,col);
+  document.getElementById('qcred').textContent='Editorial Plate Artwork • Custom SVG Illustration';
+  document.getElementById('qtxt').textContent=q;
+  const box=document.getElementById('qopts');box.innerHTML='';
+  const keys=['A','B','C','D'];
+  opts.forEach((t,i)=>{
+    const b=document.createElement('button');b.className='opt';
+    b.innerHTML=`<span class="opt-k">${keys[i]}</span><span class="opt-t">${[...t].map(c=>`<span class="ltr">${c}</span>`).join('')}</span>`;
+    b.onclick=()=>pick(i,ans,b);box.appendChild(b);
+  });
+  timer=setInterval(()=>{
+    left-=0.1;
+    document.getElementById('tfill').style.width=`${Math.max(0,(left/15)*100)}%`;
+    document.getElementById('qtime').textContent=`${Math.max(0,Math.ceil(left))}s`;
+    if(left<=0){clearInterval(timer);pick(-1,ans,null);}
+  },100);
+}
+function pick(choice,ans,btn){
+  if(locked)return;locked=true;clearInterval(timer);
+  const btns=[...document.querySelectorAll('.opt')];
+  btns.forEach(b=>b.disabled=true);
+  if(choice===ans){score++;btn.classList.add('right');}
+  else if(btn){btn.classList.add('wrong');}
+  btns[ans].classList.add('right');
+  const letters=btns[ans].querySelectorAll('.ltr');
+  letters.forEach((el,i)=>setTimeout(()=>el.classList.add('lit'),i*65));
+  setTimeout(()=>{
+    idx++;
+    if(idx<10)showQ();
+    else{
+      document.getElementById('qg').style.display='none';
+      document.getElementById('qr').style.display='block';
+      document.getElementById('qscore').textContent=score;
+      document.getElementById('qmsg').textContent=score>=8?'Certified D-DAY Scholar!':score>=5?'Solid ARMY Knowledge!':'Time for a Duality Re-Read!';
+    }
+  },3000);
+}
+</script>
+</body>
+</html>
