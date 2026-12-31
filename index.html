@@ -4,115 +4,133 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>THREE NAMES, TWO VOICES, ONE MAN • Min Yoongi, SUGA, Agust D</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Cpath d='M30 25 L70 25 L50 45 Z M50 45 L30 75 L70 75 Z' fill='%23c8a261' stroke='%23b22222' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2307080a'/%3E%3Cpath d='M30 25 L70 25 L50 45 Z M50 45 L30 75 L70 75 Z' fill='%235ce1e6' stroke='%23ff2a4b' stroke-width='2.5'/%3E%3C/svg%3E">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Noto+Serif+KR:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap');
-:root{--bg:#0a0a0a;--card:#141414;--gold:#c8a261;--crim:#b22222;--crim-d:#7a1c1d;--mint:#82c0cc;--txt:#e2e8f0;--mut:#94a3b8;--dim:#64748b;--bd:#222;--bd-a:#3a3222}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap');
+:root{
+  --bg:#07080a;
+  --card:#0e1116;
+  --mint:#5ce1e6;
+  --teal:#1e6070;
+  --crim:#ff2a4b;
+  --crim-d:#8f1024;
+  --txt:#eef2f6;
+  --mut:#94a3b8;
+  --dim:#64748b;
+  --bd:#1c242e;
+  --bd-a:rgba(92,225,230,.35);
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-margin-top:76px}
 body{background:var(--bg);color:var(--txt);font-family:'Space Grotesk',sans-serif;line-height:1.65;overflow-x:hidden}
-.nav{position:sticky;top:0;z-index:99;background:rgba(10,10,10,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd);padding:.7rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
-.brand{display:flex;align-items:center;gap:.5rem;color:var(--gold);text-decoration:none;font-family:'Cinzel',serif;font-weight:800;font-size:.95rem;letter-spacing:1px}
-.nav-links{display:flex;gap:.5rem;flex-wrap:wrap}
-.nav-links a{color:var(--mut);text-decoration:none;font-size:.82rem;padding:.35rem .65rem;border-radius:4px;transition:.2s}
-.nav-links a:hover{color:var(--gold);background:rgba(200,162,97,.1)}
-header{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4rem 1.5rem;background:radial-gradient(circle at center,#1a1510 0%,#0a0a0a 78%);border-bottom:1px solid var(--bd-a)}
-.pre{font-family:'Cinzel',serif;color:var(--crim);letter-spacing:5px;font-size:.95rem;font-weight:800;margin-bottom:1rem;text-transform:uppercase}
-h1{font-family:'Cinzel',serif;font-size:clamp(2.2rem,6vw,3.9rem);color:var(--gold);line-height:1.1;max-width:980px;margin-bottom:1rem}
-.sub{font-family:'Noto Serif KR',serif;color:var(--mut);font-size:1.2rem;max-width:700px;margin-bottom:2rem}
+.nav{position:sticky;top:0;z-index:99;background:rgba(7,8,10,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd);padding:.75rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.brand{display:flex;align-items:center;gap:.55rem;color:var(--mint);text-decoration:none;font-family:'Syne',sans-serif;font-weight:800;font-size:.92rem;letter-spacing:.04em}
+.nav-links{display:flex;gap:.4rem;flex-wrap:wrap}
+.nav-links a{color:var(--mut);text-decoration:none;font-size:.82rem;padding:.35rem .7rem;border-radius:4px;transition:.2s}
+.nav-links a:hover{color:var(--mint);background:rgba(92,225,230,.12)}
+header{
+  min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4rem 1.5rem;
+  background:
+    radial-gradient(circle at 20% 25%,rgba(92,225,230,.18),transparent 42%),
+    radial-gradient(circle at 80% 75%,rgba(255,42,75,.18),transparent 42%),
+    #07080a;
+  border-bottom:1px solid var(--bd-a);
+}
+.pre{font-family:'Syne',sans-serif;color:var(--crim);letter-spacing:4px;font-size:.85rem;font-weight:800;margin-bottom:1rem;text-transform:uppercase}
+h1{font-family:'Syne',sans-serif;font-size:clamp(2.3rem,6.2vw,4.1rem);color:#fff;line-height:1.05;max-width:980px;margin-bottom:1rem;text-transform:uppercase;letter-spacing:-.02em;text-shadow:0 0 28px rgba(92,225,230,.35),0 0 60px rgba(255,42,75,.2)}
+.sub{font-family:'Noto Sans KR',sans-serif;color:var(--mut);font-size:1.15rem;max-width:680px;margin-bottom:2rem}
 .badges{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.2rem}
-.badge{background:#141414;border:1px solid var(--bd-a);padding:.45rem 1rem;border-radius:20px;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
-.badge b{color:var(--gold)}
-.cta{background:linear-gradient(135deg,var(--crim),var(--crim-d));color:#fff;padding:.9rem 2rem;border-radius:4px;text-decoration:none;font-weight:700;letter-spacing:1px;border:1px solid rgba(200,162,97,.4);transition:.25s}
-.cta:hover{transform:translateY(-2px);border-color:var(--gold)}
+.badge{background:rgba(14,17,22,.85);border:1px solid var(--bd-a);padding:.45rem 1rem;border-radius:99px;font-size:.76rem;letter-spacing:1px;text-transform:uppercase}
+.badge b{color:var(--mint)}
+.cta,.q-btn{background:linear-gradient(135deg,var(--crim),var(--teal));color:#fff;padding:.9rem 2rem;border-radius:6px;text-decoration:none;font:700 .92rem 'Space Grotesk',sans-serif;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(92,225,230,.5);box-shadow:0 0 22px rgba(255,42,75,.35);cursor:pointer;transition:.25s}
+.cta:hover,.q-btn:hover{transform:translateY(-2px);border-color:var(--mint);box-shadow:0 0 30px rgba(92,225,230,.55)}
+.q-btn:active{transform:scale(.97);background:var(--mint);color:#000}
 section{padding:5rem 1.5rem;max-width:1160px;margin:0 auto;scroll-margin-top:76px}
 .sec-h{text-align:center;margin-bottom:3rem}
-.sec-tag{font-family:'Cinzel',serif;color:var(--crim);letter-spacing:4px;font-size:.8rem;text-transform:uppercase;display:block;margin-bottom:.5rem}
-.sec-t{font-family:'Cinzel',serif;color:var(--gold);font-size:clamp(1.6rem,3.5vw,2.2rem)}
-.div{width:56px;height:2px;background:var(--gold);margin:1rem auto}
+.sec-tag{font-family:'Syne',sans-serif;color:var(--crim);letter-spacing:3.5px;font-size:.78rem;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.sec-t{font-family:'Syne',sans-serif;color:#fff;font-size:clamp(1.6rem,3.6vw,2.3rem);letter-spacing:-.01em}
+.div{width:64px;height:3px;background:linear-gradient(90deg,var(--mint),var(--crim));margin:1rem auto;border-radius:2px}
 .sec-intro{max-width:680px;margin:0 auto;color:var(--mut)}
 .grid-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
-.g-card{background:var(--card);border:1px solid var(--bd);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
-.g-card:hover{transform:translateY(-4px);border-color:var(--gold)}
-.g-img{position:relative;padding-top:125%;background:#111;overflow:hidden}
+.g-card{background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.g-card:hover{transform:translateY(-4px);border-color:var(--mint);box-shadow:0 0 24px rgba(92,225,230,.2)}
+.g-img{position:relative;padding-top:125%;background:#0a0d11;overflow:hidden}
 .g-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.g-tag{position:absolute;top:.75rem;left:.75rem;background:rgba(10,10,10,.85);border:1px solid var(--gold);color:var(--gold);font-size:.68rem;padding:.25rem .6rem;border-radius:4px;text-transform:uppercase;font-weight:700}
-.g-info{padding:1.1rem;flex:1;display:flex;flex-direction:column}
-.g-info h3{font-family:'Cinzel',serif;font-size:1rem;color:#fff;margin-bottom:.35rem}
+.g-tag{position:absolute;top:.75rem;left:.75rem;background:rgba(7,8,10,.85);border:1px solid var(--mint);color:var(--mint);font-size:.66rem;padding:.25rem .6rem;border-radius:4px;text-transform:uppercase;font-weight:700;letter-spacing:.08em}
+.g-info{padding:1.15rem;flex:1;display:flex;flex-direction:column}
+.g-info h3{font-family:'Syne',sans-serif;font-size:1rem;color:#fff;margin-bottom:.35rem}
 .g-info p{font-size:.84rem;color:var(--mut);margin-bottom:.7rem}
-.g-cred{font-size:.7rem;color:var(--dim);font-style:italic;border-top:1px solid #1d1d1d;padding-top:.5rem;margin-top:auto}
-.tl-wrap{background:#0e0e0e;border:1px solid var(--bd-a);border-radius:8px;padding:1.5rem;overflow-x:auto}
+.g-cred{font-size:.7rem;color:var(--dim);font-style:italic;border-top:1px solid var(--bd);padding-top:.5rem;margin-top:auto}
+.tl-wrap{background:rgba(14,17,22,.85);border:1px solid var(--bd-a);border-radius:10px;padding:1.5rem;overflow-x:auto}
 .tl-grid{display:flex;gap:1rem;min-width:860px}
-.tl-n{flex:1;background:var(--card);border-left:3px solid var(--gold);padding:1rem;border-radius:0 6px 6px 0}
-.tl-y{font-family:'Cinzel',serif;color:var(--gold);font-size:1.15rem;font-weight:800}
-.tl-e{font-size:.72rem;color:var(--crim);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin:.2rem 0 .45rem}
+.tl-n{flex:1;background:#0a0d11;border-left:3px solid var(--mint);padding:1rem;border-radius:0 8px 8px 0}
+.tl-y{font-family:'Syne',sans-serif;color:var(--mint);font-size:1.2rem;font-weight:800}
+.tl-e{font-size:.7rem;color:var(--crim);font-weight:700;letter-spacing:1.2px;text-transform:uppercase;margin:.2rem 0 .45rem}
 .tl-n p{font-size:.8rem;color:var(--mut)}
 .essay{max-width:800px;margin:0 auto 3.5rem}
-.essay-lead{font-family:'Noto Serif KR',serif;font-size:1.18rem;border-left:3px solid var(--crim);padding-left:1.25rem;margin-bottom:1.5rem;color:#f1f5f9}
+.essay-lead{font-family:'Noto Sans KR',sans-serif;font-size:1.18rem;border-left:3px solid var(--crim);padding-left:1.25rem;margin-bottom:1.5rem;color:#fff}
 .essay p{margin-bottom:1.3rem;color:var(--txt)}
-.pq{background:linear-gradient(135deg,#16120e,#0d0d0d);border:1px solid var(--bd-a);border-left:4px solid var(--gold);padding:1.5rem 1.75rem;margin:2rem 0;border-radius:0 8px 8px 0}
-.pq q{font-family:'Noto Serif KR',serif;font-size:1.15rem;color:#fff;font-style:italic;display:block;margin-bottom:.75rem}
-.pq span{font-size:.8rem;color:var(--gold);font-weight:700;letter-spacing:1px}
+.pq{background:linear-gradient(135deg,rgba(30,96,112,.2),rgba(255,42,75,.08));border:1px solid var(--bd-a);border-left:4px solid var(--mint);padding:1.5rem 1.75rem;margin:2rem 0;border-radius:0 10px 10px 0}
+.pq q{font-family:'Noto Sans KR',sans-serif;font-size:1.12rem;color:#fff;font-style:italic;display:block;margin-bottom:.75rem}
+.pq span{font-size:.78rem;color:var(--mint);font-weight:700;letter-spacing:1px}
 .duality{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.5rem}
-.l-card{background:var(--card);border:1px solid var(--bd);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
-.l-card.bts{border-top:3px solid var(--mint)}
-.l-card.ad{border-top:3px solid var(--crim)}
-.l-top{padding:.9rem 1.25rem;background:#111;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1d1d1d;gap:.5rem}
-.l-src{font-family:'Cinzel',serif;font-size:.85rem;color:var(--gold);font-weight:700}
-.l-p{font-size:.66rem;text-transform:uppercase;padding:.2rem .5rem;border-radius:4px;font-weight:700;white-space:nowrap}
-.bts .l-p{background:rgba(130,192,204,.15);color:var(--mint)}
-.ad .l-p{background:rgba(178,34,34,.18);color:#f87171}
+.l-card{background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.l-card.bts{border-top:3px solid var(--mint);box-shadow:inset 0 12px 30px -22px rgba(92,225,230,.55)}
+.l-card.ad{border-top:3px solid var(--crim);box-shadow:inset 0 12px 30px -22px rgba(255,42,75,.6)}
+.l-top{padding:.9rem 1.25rem;background:#0a0d11;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--bd);gap:.5rem}
+.l-src{font-family:'Syne',sans-serif;font-size:.82rem;color:#fff;font-weight:700}
+.l-p{font-size:.66rem;text-transform:uppercase;padding:.2rem .55rem;border-radius:4px;font-weight:700;white-space:nowrap}
+.bts .l-p{background:rgba(92,225,230,.15);color:var(--mint)}
+.ad .l-p{background:rgba(255,42,75,.18);color:#ff6b81}
 .l-body{padding:1.4rem;flex:1}
-.l-kr{font-family:'Noto Serif KR',serif;font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:.75rem}
-.l-en{font-size:.9rem;color:var(--mut);font-style:italic;border-left:2px solid #2d3748;padding-left:.7rem}
-.l-btn{width:100%;background:#181818;border:none;color:var(--gold);padding:.7rem 1.25rem;font:600 .78rem 'Space Grotesk',sans-serif;cursor:pointer;display:flex;justify-content:space-between}
-.l-btn:hover{background:#222}
-.l-ans{display:none;padding:1rem 1.25rem;background:#0e0e0e;font-size:.84rem;color:var(--mut);border-top:1px solid #1c1c1c}
+.l-kr{font-family:'Noto Sans KR',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:.75rem}
+.l-en{font-size:.9rem;color:var(--mut);font-style:italic;border-left:2px solid var(--bd);padding-left:.7rem}
+.l-btn{width:100%;background:#131820;border:none;color:var(--mint);padding:.75rem 1.25rem;font:600 .78rem 'Space Grotesk',sans-serif;cursor:pointer;display:flex;justify-content:space-between}
+.l-btn:hover{background:#1b222d}
+.l-ans{display:none;padding:1rem 1.25rem;background:#090c10;font-size:.84rem;color:var(--mut);border-top:1px solid var(--bd)}
 .p-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.25rem}
-.p-card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:1.5rem}
+.p-card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:1.5rem;transition:.25s}
+.p-card:hover{border-color:var(--mint);box-shadow:0 0 22px rgba(92,225,230,.16)}
 .p-card small{color:var(--crim);text-transform:uppercase;font-weight:700;letter-spacing:1.2px;font-size:.68rem}
-.p-card h3{font-family:'Cinzel',serif;color:#fff;font-size:1.25rem;margin:.25rem 0}
-.p-card .art{color:var(--gold);font-size:.85rem;margin-bottom:.75rem}
+.p-card h3{font-family:'Syne',sans-serif;color:#fff;font-size:1.22rem;margin:.25rem 0}
+.p-card .art{color:var(--mint);font-size:.85rem;margin-bottom:.75rem}
 .p-card p{font-size:.85rem;color:var(--mut)}
-.q-box{background:#0f0f0f;border:1px solid var(--bd-a);border-radius:8px;max-width:680px;margin:0 auto;padding:2rem}
+.q-box{background:var(--card);border:1px solid var(--bd-a);border-radius:12px;max-width:680px;margin:0 auto;padding:2rem;box-shadow:0 0 40px rgba(92,225,230,.08)}
 .q-start,.q-res{text-align:center;padding:1.5rem .5rem}
-.q-start h3,.q-res h3{font-family:'Cinzel',serif;color:#fff;font-size:1.45rem;margin:.75rem 0}
-.q-btn{background:linear-gradient(135deg,var(--crim),var(--crim-d));color:#fff;border:1px solid rgba(200,162,97,.45);padding:.8rem 1.8rem;font:700 .9rem 'Space Grotesk',sans-serif;border-radius:4px;cursor:pointer;transition:.2s;margin-top:1rem}
-.q-btn:hover{background:linear-gradient(135deg,#c92a2a,#8c1d1e);border-color:var(--gold)}
-.q-btn:active{transform:scale(.97);background:var(--gold);color:#000}
+.q-start h3,.q-res h3{font-family:'Syne',sans-serif;color:#fff;font-size:1.45rem;margin:.75rem 0}
 .q-game,.q-res{display:none}
-.q-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1d1d1d;padding-bottom:.65rem;margin-bottom:1rem;font-weight:700}
-.q-prog{color:var(--gold)}
-.q-time{color:var(--mint)}
-.t-bar{height:4px;background:#1a1a1a;border-radius:2px;overflow:hidden;margin-bottom:1.2rem}
+.q-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--bd);padding-bottom:.65rem;margin-bottom:1rem;font-weight:700}
+.q-prog{color:var(--mint)}
+.q-time{color:var(--crim)}
+.t-bar{height:5px;background:#161c24;border-radius:3px;overflow:hidden;margin-bottom:1.2rem}
 .t-fill{height:100%;width:100%;background:linear-gradient(90deg,var(--mint),var(--crim));transition:width .1s linear}
-.q-art{background:#141414;border:1px solid #222;border-radius:6px;overflow:hidden;margin-bottom:1.1rem}
+.q-art{background:#090c10;border:1px solid var(--bd);border-radius:8px;overflow:hidden;margin-bottom:1.1rem}
 .q-art svg{width:100%;height:140px;display:block}
-.q-cred{font-size:.66rem;color:var(--dim);padding:.3rem .7rem;background:#0b0b0b;border-top:1px solid #1c1c1c}
-.q-text{font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:1.1rem;transition:opacity .35s}
-.opts{display:flex;flex-direction:column;gap:.6rem}
-.opt{background:#141414;border:1px solid #272727;color:var(--txt);padding:.85rem 1rem;border-radius:6px;font:500 .9rem 'Space Grotesk',sans-serif;text-align:left;cursor:pointer;display:flex;align-items:center;gap:.75rem;transition:.2s}
-.opt:hover:not(:disabled){border-color:var(--gold);background:#1c1c1c}
-.opt-k{width:26px;height:26px;border-radius:4px;background:#222;color:var(--mut);display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.75rem;flex-shrink:0}
-.opt.right{border-color:#2e7d32;background:rgba(46,125,50,.15)}
-.opt.right .opt-k{background:#2e7d32;color:#fff}
-.opt.wrong{border-color:#c62828;background:rgba(198,40,40,.15)}
-.opt.wrong .opt-k{background:#c62828;color:#fff}
+.q-cred{font-size:.66rem;color:var(--dim);padding:.3rem .7rem;background:#07090c;border-top:1px solid var(--bd)}
+.q-text{font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:1.1rem}
+.opts{display:flex;flex-direction:column;gap:.65rem}
+.opt{background:#0a0d11;border:1px solid var(--bd);color:var(--txt);padding:.88rem 1rem;border-radius:6px;font:500 .9rem 'Space Grotesk',sans-serif;text-align:left;cursor:pointer;display:flex;align-items:center;gap:.75rem;transition:.2s}
+.opt:hover:not(:disabled){border-color:var(--mint);background:#131922}
+.opt-k{width:26px;height:26px;border-radius:4px;background:#18202a;color:var(--mint);display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.75rem;flex-shrink:0}
+.opt.right{border-color:var(--mint);background:rgba(92,225,230,.14)}
+.opt.right .opt-k{background:var(--mint);color:#000}
+.opt.wrong{border-color:var(--crim);background:rgba(255,42,75,.14)}
+.opt.wrong .opt-k{background:var(--crim);color:#fff}
 .ltr{transition:color .12s ease}
-.ltr.lit{color:var(--gold);font-weight:700}
-.score-c{width:104px;height:104px;border-radius:50%;border:3px solid var(--gold);display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0 auto 1rem;background:rgba(200,162,97,.08)}
-.score-c b{font-size:1.9rem;color:var(--gold)}
-.sources{background:#090909;border:1px solid var(--bd);border-radius:6px;padding:1.4rem;margin-top:3rem}
-.sources h4{font-family:'Cinzel',serif;color:var(--gold);font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:.6rem}
+.ltr.lit{color:var(--mint);font-weight:700;text-shadow:0 0 8px rgba(92,225,230,.7)}
+.score-c{width:104px;height:104px;border-radius:50%;border:3px solid var(--mint);display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0 auto 1rem;background:rgba(92,225,230,.08);box-shadow:0 0 24px rgba(92,225,230,.25)}
+.score-c b{font-size:1.9rem;color:var(--mint)}
+.sources{background:#090b0f;border:1px solid var(--bd);border-radius:8px;padding:1.4rem;margin-top:3rem}
+.sources h4{font-family:'Syne',sans-serif;color:var(--mint);font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:.6rem}
 .sources ul{padding-left:1.2rem;font-size:.8rem;color:var(--dim)}
-footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-align:center;font-size:.78rem;color:var(--dim)}
+footer{background:#050608;border-top:1px solid var(--bd);padding:2rem 1rem;text-align:center;font-size:.78rem;color:var(--dim)}
 </style>
 </head>
 <body>
 
 <nav class="nav">
   <a href="#" class="brand">
-    <svg width="22" height="22" viewBox="0 0 100 100"><path d="M30 25 L70 25 L50 45 Z M50 45 L30 75 L70 75 Z" fill="#c8a261" stroke="#b22222" stroke-width="3"/></svg>
+    <svg width="22" height="22" viewBox="0 0 100 100"><path d="M30 25 L70 25 L50 45 Z M50 45 L30 75 L70 75 Z" fill="#5ce1e6" stroke="#ff2a4b" stroke-width="3"/></svg>
     YOONGI • SUGA • AGUST D
   </a>
   <div class="nav-links">
@@ -127,20 +145,20 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
 
 <header>
   <div class="pre">Three Names • Two Voices • One Man</div>
-  <h1>THE ARCHITECTURE OF NOISE AND QUIET</h1>
+  <h1>The Architecture of Noise and Quiet</h1>
   <p class="sub">Inside the dual, unvarnished world of Min Yoongi, SUGA of BTS, and Agust D</p>
   <div class="badges">
     <div class="badge"><b>SUGA</b> BTS Anchor</div>
     <div class="badge"><b>Agust D</b> The Unfiltered Persona</div>
     <div class="badge"><b>Min Yoongi</b> Producer & Composer</div>
   </div>
-  <a href="#gallery" class="cta">Explore the Journey ↓</a>
+  <a href="#gallery" class="cta">Step Inside ↓</a>
 </header>
 
 <section id="gallery">
   <div class="sec-h">
     <span class="sec-tag">Visual Identity</span>
-    <h2 class="sec-t">THE MANY FACETS OF MIN YOONGI</h2>
+    <h2 class="sec-t">The Many Facets of Min Yoongi</h2>
     <div class="div"></div>
     <p class="sec-intro">From fiery arena stages and studio focus to playful backstage candids and quiet moments at home.</p>
   </div>
@@ -167,7 +185,7 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
 <section id="timeline">
   <div class="sec-h">
     <span class="sec-tag">The Arc: 2013 → 2023</span>
-    <h2 class="sec-t">A DECADE OF EVOLUTION</h2>
+    <h2 class="sec-t">A Decade of Evolution</h2>
     <div class="div"></div>
   </div>
   <div class="tl-wrap">
@@ -184,7 +202,7 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
 <section id="lyrics">
   <div class="sec-h">
     <span class="sec-tag">Duality in Ink</span>
-    <h2 class="sec-t">SUGA IN BTS VS. AGUST D</h2>
+    <h2 class="sec-t">SUGA in BTS vs. Agust D</h2>
     <div class="div"></div>
   </div>
   <div class="essay">
@@ -239,7 +257,7 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
 <section id="producer">
   <div class="sec-h">
     <span class="sec-tag">Behind the Curtain</span>
-    <h2 class="sec-t">THE PRODUCER FOR OTHER ARTISTS</h2>
+    <h2 class="sec-t">The Producer for Other Artists</h2>
     <div class="div"></div>
   </div>
   <div class="p-grid">
@@ -252,7 +270,7 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
 <section id="stillness">
   <div class="sec-h">
     <span class="sec-tag">Stage Fire & Quiet Home</span>
-    <h2 class="sec-t">MIN HOLLY, CATS & THE TWO STAGES</h2>
+    <h2 class="sec-t">Min Holly, Cats & The Two Stages</h2>
     <div class="div"></div>
   </div>
   <div class="essay">
@@ -263,15 +281,15 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
 
 <section id="quiz">
   <div class="sec-h">
-    <span class="sec-tag">50-Question Rotating Bank</span>
-    <h2 class="sec-t">HOW WELL DO YOU KNOW YOONGI, SUGA & AGUST D?</h2>
+    <span class="sec-tag">Step Into the Lab</span>
+    <h2 class="sec-t">How Well Do You Know Yoongi, SUGA & Agust D?</h2>
     <div class="div"></div>
   </div>
   <div class="q-box">
     <div id="qs" class="q-start">
-      <div style="font-size:2.5rem;color:var(--gold)">◆</div>
-      <h3>10 Random Questions • 15 Seconds Each</h3>
-      <p style="color:var(--mut);font-size:.9rem">Pulled fresh from a 50-question bank every time you play.</p>
+      <div style="font-size:2.4rem;color:var(--mint)">◆</div>
+      <h3>10 Questions • 15 Seconds Each</h3>
+      <p style="color:var(--mut);font-size:.9rem">Think you know every side of him? Hit start and find out.</p>
       <button class="q-btn" onclick="startQ()">Start the Challenge</button>
     </div>
     <div id="qg" class="q-game">
@@ -284,7 +302,7 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
     <div id="qr" class="q-res">
       <div class="score-c"><b id="qscore">0</b><span style="font-size:.75rem;color:var(--dim)">/ 10</span></div>
       <h3 id="qmsg">Nice run!</h3>
-      <button class="q-btn" onclick="startQ()">Play Again (New 10)</button>
+      <button class="q-btn" onclick="startQ()">Try Again</button>
     </div>
   </div>
   <div class="sources">
@@ -292,67 +310,67 @@ footer{background:#060606;border-top:1px solid var(--bd);padding:2rem 1rem;text-
     <ul>
       <li><em>SUGA: Road to D-DAY</em> (Disney+ / Weverse Documentary, 2023) — creative process and tour reflections.</li>
       <li><em>Suchwita</em> (BANGTANTV, 2022–2024) — candid artist interviews and production history.</li>
-      <li>Official BigHit Music / Hybe lyric notes and Melon Music Awards producer credits.</li>
+      <li>Official BigHit Music / HYBE lyric notes and Melon Music Awards producer credits.</li>
     </ul>
   </div>
 </section>
 
-<footer><p>Editorial Tribute • Min Yoongi / SUGA / Agust D — Built in Obsidian, Gold, Crimson & Mint.</p></footer>
+<footer><p>Editorial Tribute • Min Yoongi / SUGA / Agust D — Built in Obsidian, Ice Mint, Deep Teal & Neon Crimson.</p></footer>
 
 <script>
 const tog=id=>{const el=document.getElementById(id);el.style.display=el.style.display==='block'?'none':'block'};
-const svgPlate=(label,accent)=>`<svg viewBox="0 0 600 140" xmlns="http://www.w3.org/2000/svg"><rect width="600" height="140" fill="#121212"/><rect x="14" y="14" width="572" height="112" fill="none" stroke="${accent}" stroke-opacity="0.45" stroke-width="1.5"/><text x="300" y="76" fill="${accent}" font-family="Cinzel,serif" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="4">${label}</text></svg>`;
+const svgPlate=(label,accent)=>`<svg viewBox="0 0 600 140" xmlns="http://www.w3.org/2000/svg"><rect width="600" height="140" fill="#090c10"/><rect x="14" y="14" width="572" height="112" rx="6" fill="none" stroke="${accent}" stroke-opacity="0.55" stroke-width="1.5"/><text x="300" y="77" fill="${accent}" font-family="Syne,sans-serif" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="4">${label}</text></svg>`;
 const BANK=[
-["When was Min Yoongi born?",["March 9, 1993","December 30, 1995","February 18, 1994","September 12, 1994"],0,"BIRTHDAY PLATE","#c8a261"],
-["Where was Yoongi born?",["Daegu, South Korea","Busan, South Korea","Gwangju, South Korea","Ilsan, South Korea"],0,"DAEGU TOWN","#b22222"],
-["What does the 'DT' in Agust D stand for?",["Daegu Town","Dark Tone","Double Track","Deep Tempo"],0,"AGUST D","#c8a261"],
-["What is the name of Yoongi's toy poodle?",["Min Holly","Yeontan","Bam","Monie"],0,"MIN HOLLY","#82c0cc"],
-["Which 2016 mixtape introduced Agust D?",["Agust D","D-2","D-DAY","Hope World"],0,"2016 MIXTAPE","#b22222"],
-["Which 2023 album completed the Agust D trilogy?",["D-DAY","D-2","Face","Indigo"],0,"D-DAY 2023","#c8a261"],
-["What caused Yoongi's left shoulder injury in 2012?",["A delivery accident","A basketball fall","A stage jump","A gym injury"],0,"THE SHOULDER","#b22222"],
-["In what year did Yoongi have shoulder surgery?",["2020","2018","2016","2022"],0,"RECOVERY 2020","#82c0cc"],
-["Which song names the brain's fear center?",["AMYGDALA","Daechwita","Shadow","Seesaw"],0,"AMYGDALA","#b22222"],
-["Which track opens with 'Ctrl C, Ctrl V'?",["Tomorrow","NO","Danger","Dope"],0,"TOMORROW","#82c0cc"],
-["What famous 2018 quote is he known for?",["It's okay not to have a dream","Dream bigger every day","Never rest twice","Be number one always"],0,"2018 QUOTE","#c8a261"],
-["Which year did Yoongi famously wear a maid outfit?",["2015","2019","2021","2023"],0,"VARIETY ERA","#c8a261"],
-["Which snack does he love grabbing casually?",["Tangerines","Pickles","Marshmallows","Pretzels"],0,"FAV SNACK","#c8a261"],
-["Which artist sang 'Wine' produced by SUGA?",["Suran","Heize","Taeyeon","Lee Hi"],0,"PRODUCER","#82c0cc"],
-["Which IU track did SUGA produce and feature on?",["eight","Palette","Lilac","Blueming"],0,"IU • EIGHT","#82c0cc"],
-["Which PSY hit did SUGA produce and feature on?",["That That","Gangnam Style","Gentleman","New Face"],0,"THAT THAT","#c8a261"],
-["What is the name of Yoongi's talk show?",["Suchwita","Run BTS","In the SOOP","Bon Voyage"],0,"SUCHWITA","#c8a261"],
-["What instrument did Yoongi start learning early?",["Piano","Cello","Drums","Saxophone"],0,"GENIUS LAB","#c8a261"],
-["What is the name of his studio?",["Genius Lab","Hope World","RKive","Golden Room"],0,"GENIUS LAB","#82c0cc"],
-["Which animal is Yoongi most compared to?",["Cat","Wolf","Bear","Fox"],0,"CAT ENERGY","#82c0cc"],
-["Which track features 'Min Yoongi is already dead'?",["The Last","So Far Away","People","Haegeum"],0,"THE LAST","#b22222"],
-["Which BTS album features 'Interlude: Shadow'?",["Map of the Soul: 7","Wings","BE","Proof"],0,"SHADOW","#82c0cc"],
-["Which instrument gives 'Haegeum' its title?",["A traditional Korean string instrument","A brass horn","A flute","A wooden drum"],0,"HAEGEUM","#b22222"],
-["Which year did 'D-2' drop?",["2020","2019","2021","2018"],0,"D-2 ERA","#c8a261"],
-["What is the title track of 'D-2'?",["Daechwita","People","Burn It","Honsool"],0,"DAECHWITA","#b22222"],
-["What is the title track of 'D-DAY'?",["Haegeum","AMYGDALA","Snooze","Life Goes On"],0,"D-DAY","#b22222"],
-["What drink is Yoongi often seen holding backstage?",["Iced Americano","Matcha Latte","Apple Juice","Cola"],0,"AMERICANO","#c8a261"],
-["What does 'SUGA' spell backward?",["AGUS","GUSA","UGAS","ASGU"],0,"WORDPLAY","#c8a261"],
-["Which 2023 documentary followed his album making?",["Road to D-DAY","Break the Silence","Burn the Stage","Bring the Soul"],0,"DOCUMENTARY","#82c0cc"],
-["Which song did he write for 'Love Yourself: Answer'?",["Trivia: Seesaw","Epiphany","Euphoria","Serendipity"],0,"SEESAW","#82c0cc"],
-["Which underground crew did Yoongi rap with pre-debut?",["D-Town","Epik High","Illionaire","AOMG"],0,"D-TOWN","#b22222"],
-["What color is most tied to his BTS fandom?",["Purple","Silver","Lime","Coral"],0,"ARMY","#c8a261"],
-["Which track closes the 'D-DAY' album?",["Life Goes On","Polar Night","HUH?!","SDL"],0,"CLOSER","#82c0cc"],
-["Which track features Ryuichi Sakamoto and Woosung?",["Snooze","People Pt.2","Haegeum","Burn It"],0,"SNOOZE","#c8a261"],
-["Which artist featured on 'People Pt.2'?",["IU","Suran","Halsey","MAX"],0,"PEOPLE PT.2","#82c0cc"],
-["In 'AMYGDALA', what flower does he say blooms?",["Lotus","Rose","Lily","Orchid"],0,"LOTUS","#b22222"],
-["What sport did Yoongi play a lot in school?",["Basketball","Baseball","Tennis","Soccer"],0,"SHOOTING GUARD","#c8a261"],
-["What basketball position inspired 'SUGA'?",["Shooting Guard","Center","Small Forward","Coach"],0,"SUGA","#c8a261"],
-["What is his BTS debut date?",["June 13, 2013","July 9, 2013","March 9, 2013","June 1, 2013"],0,"DEBUT 2013","#c8a261"],
-["Which 2016 track features Suran on 'Agust D'?",["So Far Away","Tony Montana","Give It to Me","724148"],0,"SO FAR AWAY","#82c0cc"],
-["Which 'Agust D' track refers to his studio address?",["724148","140503","The Last","Interlude"],0,"724148","#b22222"],
-["Which 'Agust D' track refers to a past date?",["140503 at dawn","28","Strange","Honsool"],0,"140503","#b22222"],
-["Which BTS song features his iconic 'A to the G to the U to the STD'?",["Cypher Pt. 3","Not Today","Mic Drop","Fire"],0,"CYPHER","#b22222"],
-["What is his zodiac sign?",["Pisces","Aries","Leo","Taurus"],0,"PISCES","#82c0cc"],
-["Which dog breed is Min Holly?",["Toy Poodle","Pomeranian","Doberman","Shiba"],0,"MIN HOLLY","#82c0cc"],
-["Which year did he win Best Producer at Melon Music Awards?",["2017","2015","2021","2023"],0,"MMA 2017","#c8a261"],
-["Which track means 'drinking alone'?",["Honsool","Set Me Free","SDL","Burn It"],0,"HONSOOL","#b22222"],
-["Who joined him on 'Burn It'?",["MAX","PSY","IU","j-hope"],0,"BURN IT","#c8a261"],
-["Which 'D-2' song features RM?",["Strange","28","People","Moonlight"],0,"STRANGE","#82c0cc"],
-["What city hosted the final D-DAY tour stops?",["Seoul","Tokyo","Chicago","Bangkok"],0,"FINAL SHOW","#b22222"]
+["When was Min Yoongi born?",["March 9, 1993","December 30, 1995","February 18, 1994","September 12, 1994"],0,"BIRTHDAY PLATE","#5ce1e6"],
+["Where was Yoongi born?",["Daegu, South Korea","Busan, South Korea","Gwangju, South Korea","Ilsan, South Korea"],0,"DAEGU TOWN","#ff2a4b"],
+["What does the 'DT' in Agust D stand for?",["Daegu Town","Dark Tone","Double Track","Deep Tempo"],0,"AGUST D","#5ce1e6"],
+["What is the name of Yoongi's toy poodle?",["Min Holly","Yeontan","Bam","Monie"],0,"MIN HOLLY","#5ce1e6"],
+["Which 2016 mixtape introduced Agust D?",["Agust D","D-2","D-DAY","Hope World"],0,"2016 MIXTAPE","#ff2a4b"],
+["Which 2023 album completed the Agust D trilogy?",["D-DAY","D-2","Face","Indigo"],0,"D-DAY 2023","#5ce1e6"],
+["What caused Yoongi's left shoulder injury in 2012?",["A delivery accident","A basketball fall","A stage jump","A gym injury"],0,"THE SHOULDER","#ff2a4b"],
+["In what year did Yoongi have shoulder surgery?",["2020","2018","2016","2022"],0,"RECOVERY 2020","#5ce1e6"],
+["Which song names the brain's fear center?",["AMYGDALA","Daechwita","Shadow","Seesaw"],0,"AMYGDALA","#ff2a4b"],
+["Which track opens with 'Ctrl C, Ctrl V'?",["Tomorrow","NO","Danger","Dope"],0,"TOMORROW","#5ce1e6"],
+["What famous 2018 quote is he known for?",["It's okay not to have a dream","Dream bigger every day","Never rest twice","Be number one always"],0,"2018 QUOTE","#5ce1e6"],
+["Which year did Yoongi famously wear a maid outfit?",["2015","2019","2021","2023"],0,"VARIETY ERA","#ff2a4b"],
+["Which snack does he love grabbing casually?",["Tangerines","Pickles","Marshmallows","Pretzels"],0,"FAV SNACK","#5ce1e6"],
+["Which artist sang 'Wine' produced by SUGA?",["Suran","Heize","Taeyeon","Lee Hi"],0,"PRODUCER","#5ce1e6"],
+["Which IU track did SUGA produce and feature on?",["eight","Palette","Lilac","Blueming"],0,"IU • EIGHT","#5ce1e6"],
+["Which PSY hit did SUGA produce and feature on?",["That That","Gangnam Style","Gentleman","New Face"],0,"THAT THAT","#ff2a4b"],
+["What is the name of Yoongi's talk show?",["Suchwita","Run BTS","In the SOOP","Bon Voyage"],0,"SUCHWITA","#5ce1e6"],
+["What instrument did Yoongi start learning early?",["Piano","Cello","Drums","Saxophone"],0,"GENIUS LAB","#5ce1e6"],
+["What is the name of his studio?",["Genius Lab","Hope World","RKive","Golden Room"],0,"GENIUS LAB","#5ce1e6"],
+["Which animal is Yoongi most compared to?",["Cat","Wolf","Bear","Fox"],0,"CAT ENERGY","#5ce1e6"],
+["Which track features 'Min Yoongi is already dead'?",["The Last","So Far Away","People","Haegeum"],0,"THE LAST","#ff2a4b"],
+["Which BTS album features 'Interlude: Shadow'?",["Map of the Soul: 7","Wings","BE","Proof"],0,"SHADOW","#5ce1e6"],
+["Which instrument gives 'Haegeum' its title?",["A traditional Korean string instrument","A brass horn","A flute","A wooden drum"],0,"HAEGEUM","#ff2a4b"],
+["Which year did 'D-2' drop?",["2020","2019","2021","2018"],0,"D-2 ERA","#5ce1e6"],
+["What is the title track of 'D-2'?",["Daechwita","People","Burn It","Honsool"],0,"DAECHWITA","#ff2a4b"],
+["What is the title track of 'D-DAY'?",["Haegeum","AMYGDALA","Snooze","Life Goes On"],0,"D-DAY","#ff2a4b"],
+["What drink is Yoongi often seen holding backstage?",["Iced Americano","Matcha Latte","Apple Juice","Cola"],0,"AMERICANO","#5ce1e6"],
+["What does 'SUGA' spell backward?",["AGUS","GUSA","UGAS","ASGU"],0,"WORDPLAY","#5ce1e6"],
+["Which 2023 documentary followed his album making?",["Road to D-DAY","Break the Silence","Burn the Stage","Bring the Soul"],0,"DOCUMENTARY","#5ce1e6"],
+["Which song did he write for 'Love Yourself: Answer'?",["Trivia: Seesaw","Epiphany","Euphoria","Serendipity"],0,"SEESAW","#5ce1e6"],
+["Which underground crew did Yoongi rap with pre-debut?",["D-Town","Epik High","Illionaire","AOMG"],0,"D-TOWN","#ff2a4b"],
+["What color is most tied to his BTS fandom?",["Purple","Silver","Lime","Coral"],0,"ARMY","#5ce1e6"],
+["Which track closes the 'D-DAY' album?",["Life Goes On","Polar Night","HUH?!","SDL"],0,"CLOSER","#5ce1e6"],
+["Which track features Ryuichi Sakamoto and Woosung?",["Snooze","People Pt.2","Haegeum","Burn It"],0,"SNOOZE","#5ce1e6"],
+["Which artist featured on 'People Pt.2'?",["IU","Suran","Halsey","MAX"],0,"PEOPLE PT.2","#5ce1e6"],
+["In 'AMYGDALA', what flower does he say blooms?",["Lotus","Rose","Lily","Orchid"],0,"LOTUS","#ff2a4b"],
+["What sport did Yoongi play a lot in school?",["Basketball","Baseball","Tennis","Soccer"],0,"SHOOTING GUARD","#5ce1e6"],
+["What basketball position inspired 'SUGA'?",["Shooting Guard","Center","Small Forward","Coach"],0,"SUGA","#5ce1e6"],
+["What is his BTS debut date?",["June 13, 2013","July 9, 2013","March 9, 2013","June 1, 2013"],0,"DEBUT 2013","#5ce1e6"],
+["Which 2016 track features Suran on 'Agust D'?",["So Far Away","Tony Montana","Give It to Me","724148"],0,"SO FAR AWAY","#5ce1e6"],
+["Which 'Agust D' track refers to his studio address?",["724148","140503","The Last","Interlude"],0,"724148","#ff2a4b"],
+["Which 'Agust D' track refers to a past date?",["140503 at dawn","28","Strange","Honsool"],0,"140503","#ff2a4b"],
+["Which BTS song features his iconic 'A to the G to the U to the STD'?",["Cypher Pt. 3","Not Today","Mic Drop","Fire"],0,"CYPHER","#ff2a4b"],
+["What is his zodiac sign?",["Pisces","Aries","Leo","Taurus"],0,"PISCES","#5ce1e6"],
+["Which dog breed is Min Holly?",["Toy Poodle","Pomeranian","Doberman","Shiba"],0,"MIN HOLLY","#5ce1e6"],
+["Which year did he win Best Producer at Melon Music Awards?",["2017","2015","2021","2023"],0,"MMA 2017","#5ce1e6"],
+["Which track means 'drinking alone'?",["Honsool","Set Me Free","SDL","Burn It"],0,"HONSOOL","#ff2a4b"],
+["Who joined him on 'Burn It'?",["MAX","PSY","IU","j-hope"],0,"BURN IT","#5ce1e6"],
+["Which 'D-2' song features RM?",["Strange","28","People","Moonlight"],0,"STRANGE","#5ce1e6"],
+["What city hosted the final D-DAY tour stops?",["Seoul","Tokyo","Chicago","Bangkok"],0,"FINAL SHOW","#ff2a4b"]
 ];
 let pool=[],idx=0,score=0,timer=null,left=15,locked=false;
 const shuf=a=>[...a].sort(()=>Math.random()-.5);
@@ -365,7 +383,10 @@ function startQ(){
 }
 function showQ(){
   clearInterval(timer);locked=false;left=15;
-  const [q,opts,ans,label,col]=pool[idx];
+  const [q,rawOpts,rawAns,label,col]=pool[idx];
+  const order=shuf([0,1,2,3]);
+  const opts=order.map(i=>rawOpts[i]);
+  const ans=order.indexOf(rawAns);
   document.getElementById('qprog').textContent=`${idx+1}/10`;
   document.getElementById('qtime').textContent='15s';
   document.getElementById('tfill').style.width='100%';
