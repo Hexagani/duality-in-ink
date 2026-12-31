@@ -5,9 +5,8 @@ An interactive, single-page editorial web feature exploring the artistry, dualit
 Designed as a mood-driven digital magazine experience, the page pairs bilingual Korean + English lyric comparisons with curated photography, a decade-spanning era timeline, a producer spotlight, and a timed interactive quiz.
 
 ---
-
 ## Live Demo
-`https://hexagani.github.io/duality-in-ink/`
+https://hexagani.github.io/duality-in-ink/
 
 ---
 
